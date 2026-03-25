@@ -18,5 +18,5 @@ numero = int(input("Digite um número: "))
 
 print(f"O numero que você digitou é: {numero}")
 
-for i in range(numero,-1,-1):
-    print(f"{i}")
+for pamonha in range(numero,-1,-1):
+    print(f"{pamonha}")

@@ -13,10 +13,10 @@
 
 # Fim
 
-numero = 0
+idosa = 0
 
-for i in range(numero,101,2):
-    numero += i
+for idoso in range(idosa,101,2):
+    idosa += idoso
 
-    print(f'A soma dos número pares de 1 e 100 é: {numero}')
+    print(f'A soma dos número pares de 1 e 100 é: {idosa}')
 
